@@ -516,7 +516,7 @@ class BankApp:
             new_balance = current_balance - amount
             
             # Check minimum balance
-            min_balance = 5000 if acc_type == 'Savings' else 0
+            min_balance = 500 if acc_type == 'Savings' else 0
             if new_balance < min_balance:
                 messagebox.showwarning("Insufficient Balance",
                                       f"Cannot withdraw. Minimum balance for {acc_type} account is ₹{min_balance}")
